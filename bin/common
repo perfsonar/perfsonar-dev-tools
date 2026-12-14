@@ -21,7 +21,7 @@ LIBEXEC="${TOP}/libexec"
 PATH="${WHEREAMI}:${PATH}"
 
 # Git projects we want to release
-PROJECTS=("psconfig" "pscheduler" "toolkit" "bundles" "owamp" "perl-shared" "ls-registration-daemon" "i2util" "docs" "perfsonar-testpoint-docker" "perfsonar-tools-docker" "minor-packages" "perfsonar-repo" "sca-auth" "psconfig-web" "archive" "logstash" "elmond" "grafana" "host-metrics" "microdep" "project")
+PROJECTS=("psconfig" "pscheduler" "toolkit" "bundles" "owamp" "perl-shared" "ls-registration-daemon" "docs" "perfsonar-testpoint-docker" "perfsonar-tools-docker" "minor-packages" "perfsonar-repo" "sca-auth" "psconfig-web" "archive" "logstash" "elmond" "grafana" "host-metrics" "microdep" "project")
 
 # Directories we want to ignore
 FIND_IGNORE=-not\ -regex\ '.*/(unibuild-work|multiarch_build)/.*'
